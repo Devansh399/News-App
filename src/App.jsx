@@ -3,7 +3,7 @@ import './App.css'
 import Navbar from './Components/Navbar'
 import News from './page/News'
 import Categories from './Components/Categories'
-import Footer from './Components/footer'
+import Footer from './Components/Footer'
 
 function App() {
  
